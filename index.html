@@ -204,13 +204,17 @@
                 <h2 class="section-title">Experiences</h2>
                 <div class="experience-item">
                     <span class="date-badge">November 2024 - Present</span>
-                    <h4>Data Engineer</h4>
+                    <h4>AI Engineer</h4>
                     <p class="text-info">Kilani group | Tunis, Tunisia</p>
                     <ul class="list-unstyled">
-                        <li>- Developed a medallion architecture for IoT production sensors, from API ingestion to data lake and data warehouse, using Python, MongoDB, Airflow, and Docker.</li>
-                        <li>- Built real-time dashboards for the RAP solution using PySpark and Kafka.</li>
-                        <li>- Designed and implemented a 500 GB data warehouse supporting Fatales reporting across multiple business units.</li>
-                        <li>- Developed machine learning models using deduplication and DBSCAN, reducing Nespresso customer name entries from 30K to 20K.</li>
+                        <li>- Automated customer data deduplication using DBSCAN, reducing Nespresso customer entries from 30,000 to 20,000 (-33%) and improving data quality for downstream analytics.</li>
+                        <li>- Designed a multi-LLM architecture interacting with a 500 GB data warehouse: a lightweight LLM handles simple tasks and a more powerful LLM handles complex tasks, with requests routed according to their difficulty.</li>
+                        <li>- Integrated diffusion models to generate "what-if" scenarios from data warehouse data, enabling simulation and decision support for business teams.</li>
+                        <li>- Modeled the data warehouse (constellation schema) for multi-unit reporting, reducing report generation time by 70%.</li>
+                        <li>- Built Agentic Optimizer, a multi-agent system for stock optimization: agents coordinate demand forecasting and inventory rebalancing across stores.</li>
+                        <li>- Developed the data preparation and feature engineering pipeline (Polars), including rolling sales indicators over 3, 7, 15 and 30 days, to feed a LightGBM demand forecasting model (RMSE: 0.2086).</li>
+                        <li>- Implemented an orchestration layer managing agent coordination, caching, and aggregation of forecasting and optimization results.</li>
+                        <li>- Created a Dash dashboard presenting forecasts, stock levels, stock-out risks, and store-to-store transfer recommendations.</li>
                     </ul>
                 </div>
                 <div class="experience-item">
